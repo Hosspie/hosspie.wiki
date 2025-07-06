@@ -1,1 +1,1 @@
-## [Hosspie는 무엇인가요?](https://github.com/Hosspie/hosspie/wiki/Hosspie%EB%8A%94-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94%3F)
+## [Hosspie 소개](https://github.com/Hosspie/hosspie/wiki/Hosspie%EB%8A%94-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94%3F)
